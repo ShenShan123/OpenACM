@@ -1,0 +1,21 @@
+DATAFLOW : WS #WS/OS
+
+# SRAM parameters
+SRAM_ROW : 16
+SRAM_COL : 8
+SRAM_BANK : 1
+
+#MULTIPLIER parameters
+MUL_NUM : 4
+MUL_A_WIDTH : 8
+MUL_W_WIDTH : 8
+MUL_TYPE : 1 #1. Exact  2. Approx4-3  3. Log
+MUL_SIGNED : 1
+
+#ADDER&ACCUMULATOR parameters
+ACC_WIDTH : 32
+ADD_TYPE : 1 #1. Brent-Kung 2. RCA 3. CLA 4. Han-Carlson
+
+#PE_ARRAY parameters
+PE_ROW : 16
+PE_COL : 16

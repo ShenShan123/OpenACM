@@ -1,0 +1,15 @@
+read_verilog -lib synth/sram_blackbox.v
+read_verilog -sv adder.v
+read_verilog -sv sram_banked.v
+read_verilog -sv Exact_8bit.v
+read_verilog -sv rfsp16x8.v
+read_verilog -sv pe_1sram_4mul.v
+read_verilog -sv pe_array.v
+
+hierarchy -check -top pe_array
+synth -top pe_array
+check -assert
+stat -top pe_array
+
+write_verilog -noattr synth/pe_array_generic.v
+write_json synth/pe_array_generic.json
