@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "purpose": "Clean English source package; original project preserved.",
+  "date": "2026-12-14",
+  "purpose": "Current English delivery; original packaging provenance retained.",
   "included_files": [
     {
       "source": "WS/adder.v",
@@ -99,62 +99,40 @@
       "package_sha256": "7e6f88069322872acd69251ae1fcf4bddec47404f1c5f019c907b3588675207f"
     },
     {
-      "source": "WS/tb_axi_ws.v",
-      "destination": "WS/tb_axi_ws.v",
-      "source_sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae",
-      "package_sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae"
-    },
-    {
-      "source": "OS/tb_axi_os.v",
-      "destination": "OS/tb_axi_os.v",
-      "source_sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644",
-      "package_sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644"
-    },
-    {
       "source": "parameter/generate.py",
-      "destination": "parameter/generate.py",
+      "destination": "parameterization/generate.py",
       "source_sha256": "72191af59cacfbc64d02e01d7921caecbc0f8d97eca64aff31789b8dfc25dff4",
       "package_sha256": "6c002548eb681fff459f04285bf2025fc5dc336a0738dc1df791c25dde6c46fd"
     },
     {
       "source": "parameter/verify_ws.py",
-      "destination": "parameter/verify_ws.py",
+      "destination": "parameterization/verify_ws.py",
       "source_sha256": "efcad25553d3a9b314a26221db2aa0eacfac9eacfefd238b108a4b86c95987c2",
-      "package_sha256": "a7c38ae2fd8e573f532d119b937f6f05898c0096cefecc8cac92a727e6959bf1"
+      "package_sha256": "44b76f6076d7670c2927a3c45545498c79310185c02961e85e558e9fd5e48e1a",
+      "initial_package_sha256": "a7c38ae2fd8e573f532d119b937f6f05898c0096cefecc8cac92a727e6959bf1"
     },
     {
       "source": "parameter/verify_os.py",
-      "destination": "parameter/verify_os.py",
+      "destination": "parameterization/verify_os.py",
       "source_sha256": "c5590fa47062232c8a2396acc84feed6b6e941e998a501997b7202f3c3be837f",
-      "package_sha256": "5b4b24d6c947e7d09cf7913417230c216ae4b81cb232bd97d88f114f2f0751e2"
+      "package_sha256": "8c33c8b17bf21ae8c0b85720e4e3a7f940f1a917daee8f0f097361b307fc8791",
+      "initial_package_sha256": "5b4b24d6c947e7d09cf7913417230c216ae4b81cb232bd97d88f114f2f0751e2"
     },
     {
       "source": "parameter/tb_pe_array_WS.v",
-      "destination": "parameter/tb_pe_array_WS.v",
+      "destination": "parameterization/tb_pe_array_WS.v",
       "source_sha256": "9614f830f368cab70fc44cfca7099f8e880722d5b445c4b3bf82d3f1c6f53171",
       "package_sha256": "af9690b5dff484e65eb359ed5fc96724124e7efff6e40c92dbc22a4a531532cc"
     },
     {
       "source": "parameter/tb_pe_array_OS.v",
-      "destination": "parameter/tb_pe_array_OS.v",
+      "destination": "parameterization/tb_pe_array_OS.v",
       "source_sha256": "b5868584767e09cba78c8765943e60298ea3790dd2eb53d0ef27df3f22edefee",
       "package_sha256": "8cc96e051f6cdb08da975837c9dda22c9a07d3654adc0d245001cc3df0c9ad52"
     },
     {
-      "source": "parameter/tb_sram_bank_edges.v",
-      "destination": "parameter/tb_sram_bank_edges.v",
-      "source_sha256": "70cf978f4a9f4e5ee7fe442125782bcff95469a1005b3752346b52638e775e07",
-      "package_sha256": "752a258a4d70a6932078e9993855f442e0003f5c3a48548d07c78e0931214299"
-    },
-    {
-      "source": "parameter/tb_pe_array_OS_bank_edges.v",
-      "destination": "parameter/tb_pe_array_OS_bank_edges.v",
-      "source_sha256": "e85e6fb0c1013896a0330d868dabde6ca73978ee0708e11ab087ec53b73b7954",
-      "package_sha256": "de4be45a567073187ea2d56d21726b83125362f6055cf2244b34b9f4235da0d4"
-    },
-    {
       "source": "parameter/parameter.yaml",
-      "destination": "parameter/parameter.yaml",
+      "destination": "parameterization/parameter.yaml",
       "source_sha256": "fb0e6ae1c01faeecdcb2729f0d41b5001cd27ea670af352beffde62e799c6a8b",
       "package_sha256": "15126774e97d76844c492ae6f4f11d38a71e0c0488770a3d4f202f731c6c5b8c"
     },
@@ -270,18 +248,18 @@
   "package_files": [
     {
       "path": ".gitignore",
-      "sha256": "397cd63f368f96b8ecde3f8ae6b57293d47541de5f66cb732fe841d2bbe396ad",
-      "bytes": 176
+      "sha256": "70bd67062b16f1a3ae9b869965c9272ff217b8b76c38f528c7ca48cc66fc8713",
+      "bytes": 170
     },
     {
       "path": "docs/INTERFACES.md",
-      "sha256": "6a24a427f1bb18a5aa670bbff59e92824ff14fb732a10c4649281042ad935433",
-      "bytes": 7007
+      "sha256": "20d083e75250371dd64e23cfdc77ad22ce1069faead3ca275fb32abd1e4824ba",
+      "bytes": 7508
     },
     {
       "path": "docs/SUPPORT_AND_VALIDATION.md",
-      "sha256": "2598137080bd097b02d312e73dc95928e2e1e9fc53511e04518c00113f4186f9",
-      "bytes": 6298
+      "sha256": "e78932279a20edf71e1f905a673658e8619f6f4d5f0d27e2be87f0e57cee57df",
+      "bytes": 7860
     },
     {
       "path": "OS/adder.v",
@@ -329,54 +307,39 @@
       "bytes": 6569
     },
     {
-      "path": "OS/tb_axi_os.v",
-      "sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644",
-      "bytes": 19330
-    },
-    {
-      "path": "parameter/generate.py",
+      "path": "parameterization/generate.py",
       "sha256": "6c002548eb681fff459f04285bf2025fc5dc336a0738dc1df791c25dde6c46fd",
       "bytes": 10287
     },
     {
-      "path": "parameter/parameter.yaml",
+      "path": "parameterization/parameter.yaml",
       "sha256": "15126774e97d76844c492ae6f4f11d38a71e0c0488770a3d4f202f731c6c5b8c",
       "bytes": 358
     },
     {
-      "path": "parameter/tb_pe_array_OS.v",
+      "path": "parameterization/tb_pe_array_OS.v",
       "sha256": "8cc96e051f6cdb08da975837c9dda22c9a07d3654adc0d245001cc3df0c9ad52",
       "bytes": 12670
     },
     {
-      "path": "parameter/tb_pe_array_OS_bank_edges.v",
-      "sha256": "de4be45a567073187ea2d56d21726b83125362f6055cf2244b34b9f4235da0d4",
-      "bytes": 9289
-    },
-    {
-      "path": "parameter/tb_pe_array_WS.v",
+      "path": "parameterization/tb_pe_array_WS.v",
       "sha256": "af9690b5dff484e65eb359ed5fc96724124e7efff6e40c92dbc22a4a531532cc",
       "bytes": 9321
     },
     {
-      "path": "parameter/tb_sram_bank_edges.v",
-      "sha256": "752a258a4d70a6932078e9993855f442e0003f5c3a48548d07c78e0931214299",
-      "bytes": 4854
+      "path": "parameterization/verify_os.py",
+      "sha256": "8c33c8b17bf21ae8c0b85720e4e3a7f940f1a917daee8f0f097361b307fc8791",
+      "bytes": 11867
     },
     {
-      "path": "parameter/verify_os.py",
-      "sha256": "5b4b24d6c947e7d09cf7913417230c216ae4b81cb232bd97d88f114f2f0751e2",
-      "bytes": 11913
-    },
-    {
-      "path": "parameter/verify_ws.py",
-      "sha256": "a7c38ae2fd8e573f532d119b937f6f05898c0096cefecc8cac92a727e6959bf1",
-      "bytes": 14349
+      "path": "parameterization/verify_ws.py",
+      "sha256": "44b76f6076d7670c2927a3c45545498c79310185c02961e85e558e9fd5e48e1a",
+      "bytes": 14303
     },
     {
       "path": "README.md",
-      "sha256": "05d9af667862ab99bb734f874727b63c8f3c737df5904aceac23e85fc0f04877",
-      "bytes": 6586
+      "sha256": "115594b31c39fa5e4fb3dc81fa19ec06b5c15ab2fb0a4bdcadd27a1d5a6c1901",
+      "bytes": 4891
     },
     {
       "path": "requirements.txt",
@@ -437,11 +400,77 @@
       "path": "WS/sram_timing_v014_sampling.v",
       "sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed",
       "bytes": 6569
+    }
+  ],
+  "original_packaging_date": "2026-12-11",
+  "checks_recorded_on": "2026-12-11",
+  "checks_scope": "Initial packaging checks only; subsequent server passes are recorded separately.",
+  "documentation_revision": {
+    "date": "2026-12-14",
+    "basis": "User-edited Chinese documents, local file inspection, user-supplied server results.",
+    "omitted_since_initial_packaging": [
+      "WS/tb_axi_ws.v",
+      "OS/tb_axi_os.v",
+      "parameter/tb_sram_bank_edges.v",
+      "parameter/tb_pe_array_OS_bank_edges.v"
+    ],
+    "rtl_files_identical_to_local_clean_project": 16,
+    "rtl_or_python_logic_modified": false,
+    "rtl_simulation_or_synthesis_run_during_revision": false
+  },
+  "subsequent_server_validation": [
+    {
+      "flow": "WS",
+      "project": "/data1/zhouzc/systolic_array/parameter/generated/ws_20261210_203658_462713/",
+      "run": "verification/run_20261210_211722_606792/",
+      "config": {
+        "SRAM_ROW": 16,
+        "SRAM_COL": 8,
+        "SRAM_BANK": 1,
+        "MUL_NUM": 4,
+        "MUL_A_WIDTH": 8,
+        "MUL_W_WIDTH": 8,
+        "ACC_WIDTH": 32,
+        "PE_ROW": 16,
+        "PE_COL": 16
+      },
+      "compared_outputs": 8192,
+      "status": "passed",
+      "exit_code": 0,
+      "timeout_disabled": true
     },
     {
-      "path": "WS/tb_axi_ws.v",
-      "sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae",
-      "bytes": 18172
+      "flow": "OS",
+      "project": "/data1/zhouzc/systolic_array/parameter/generated/os_20261210_203741_236854/",
+      "run": "verification/os_run_20261210_211804_333887/",
+      "config": {
+        "SRAM_ROW": 16,
+        "SRAM_COL": 8,
+        "SRAM_BANK": 1,
+        "MUL_NUM": 4,
+        "MUL_A_WIDTH": 8,
+        "MUL_W_WIDTH": 8,
+        "ACC_WIDTH": 32,
+        "PE_ROW": 16,
+        "PE_COL": 16
+      },
+      "requests": 256,
+      "compared_outputs": 1024,
+      "status": "passed"
     }
-  ]
+  ],
+  "server_validation_evidence_scope": "User-supplied log excerpts identify snapshots; raw logs and server RTL hashes are not bundled or independently checked.",
+  "hash_refresh": {
+    "date": "2026-12-14",
+    "scope": "SHA-256 and byte counts recomputed after English documentation sync with revised Chinese documents; manifest excludes itself.",
+    "changed_included_package_hashes": [
+      "parameterization/verify_ws.py",
+      "parameterization/verify_os.py"
+    ],
+    "initial_hashes_retained": true,
+    "current_verify_subprocess_timeout": null,
+    "verify_changes_since_initial_packaging": "Removed timeout=36000 from compilation and simulation subprocess.run calls in both verify scripts.",
+    "verification_performed": "Python syntax checks, subprocess settings inspection, Markdown links/code fences, and local file hashes; no RTL simulation or synthesis rerun.",
+    "documentation_sync": "Removed obsolete timeout paragraphs from README and SUPPORT; fixed Chinese directory command and link label."
+  }
 }

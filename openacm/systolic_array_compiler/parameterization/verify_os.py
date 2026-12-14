@@ -310,7 +310,6 @@ with compile_log.open("w", encoding="utf-8") as log:
         stdout=log,
         stderr=subprocess.STDOUT,
         check=True,
-        timeout=36000,
     )
 
 print("Compilation complete", flush=True)
@@ -330,7 +329,6 @@ with simulation_log.open("w", encoding="utf-8") as log:
         stdout=log,
         stderr=subprocess.STDOUT,
         check=True,
-        timeout=36000,
     )
 
 print("Simulation complete", flush=True)

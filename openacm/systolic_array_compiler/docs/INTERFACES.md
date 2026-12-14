@@ -1,12 +1,14 @@
 # Interfaces and Numerical Rules
 
+Updated on 2026-12-14.
+
 ## Array parameters
 
 | Parameter | Meaning | Current component limit |
 |---|---|---|
 | PE_ROW / PE_COL | Compute array rows / columns | Parameterized rectangular topology; representative sizes tested |
 | SRAM_ROW | Words per SRAM Bank | Current macro has 16 words |
-| SRAM_BANK | Local SRAM Banks per PE | Positive count; representative counts 1, 2, 3 |
+| SRAM_BANK | Local SRAM Banks per PE | Positive count; user-reported representative counts 1, 2, 3, 4 |
 | SRAM_COL (YAML) | Bits per SRAM word | Current macro is 8 bits; must equal MUL_W_WIDTH |
 | MUL_NUM | Parallel lanes per PE | 1, 2, 4, 8, 16 |
 | MUL_A_WIDTH / MUL_W_WIDTH | Activation / weight widths | Current arithmetic is 8x8 |
@@ -26,7 +28,7 @@ An 8-bit operand uses sign-magnitude: bit 7 is the sign and bits 6:0 are the mag
 
 `sram_addr` is max(1, ceil(log2(SRAM_ROW))) bits. `sram_bank_sel` is max(1, ceil(log2(SRAM_BANK))) bits. Both selections are shared at array level. `sram_ce` and `sram_we` each contain PE_ROW bits: bit r controls physical row r and is broadcast to its columns. At this interface CE/WE are active high; the SRAM compatibility wrapper converts to the macro's active-low control pins.
 
-`weight_in[col*MUL_W_WIDTH +: MUL_W_WIDTH]` is the weight written into column col of every enabled row. A PE has SRAM_BANK macro instances. Total macro count is PE_ROW * PE_COL * SRAM_BANK.
+`weight_in[col*MUL_W_WIDTH +: MUL_W_WIDTH]` is the weight written into column col of every enabled row. All lanes in a PE share its current weight. A PE has SRAM_BANK macro instances. Total macro count is PE_ROW * PE_COL * SRAM_BANK.
 
 Reset clears compute state and local selection registers; it does not erase SRAM contents. After reset, issue a new read to select the intended Bank output.
 
@@ -67,7 +69,7 @@ Multiple START commands perform a reduction. CLEAR starts a new accumulation by 
 
 ## Fixed MMIO map
 
-Addresses below are offsets interpreted through address bits [11:0]. High address bits are ignored by the current Wrapper. This is a retained limitation, not a full system address decoder.
+The RISC-V integration contract requires internal decoding to use only address bits [11:0], retaining a 4 KB window without extending decoding to 32 bits. AXI address ports are 32 bits and data ports are 64 bits; these widths are independent of CPU instruction length. The offsets below are local. The wrapper ignores high bits; system base-address decoding and target selection belong to the external interconnect.
 
 | Offset | Register/region | Behavior |
 |---|---|---|
@@ -93,4 +95,4 @@ The wrappers currently serve single-beat MMIO accesses as exercised by the TBs. 
 
 ## Address-space limits
 
-The fixed address layout may overlap as configuration sizes grow. In the default OS 16x16/four-lane/32-bit configuration, results occupy 4096 bytes by themselves. Starting them at 0x400 exceeds the 4 KB window and overlaps control addresses. The current decision is to retain and document this limit; the 2x2 AXI tests do not resolve it. Peripheral control words also provide at most one 64-bit CE/WE access. Parameter generation must not be confused with successful large-configuration AXI support.
+The fixed address layout may overlap as configuration sizes grow. In the default OS 16x16/four-lane/32-bit configuration, results occupy 4096 bytes by themselves. Starting them at 0x400 exceeds the 4 KB window and overlaps control addresses. Low-12-bit decoding is a fixed integration requirement. Layout capacity remains unresolved; a future solution must fit within 4 KB, for example through window selection or staged reads. Such mechanisms are not currently implemented. Historical 2x2 AXI tests do not resolve this issue. Peripheral control words also provide at most one 64-bit CE/WE access. Parameter generation must not be confused with successful large-configuration AXI support.
