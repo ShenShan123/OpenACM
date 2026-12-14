@@ -1,0 +1,447 @@
+{
+  "date": "2026-12-11",
+  "purpose": "Clean English source package; original project preserved.",
+  "included_files": [
+    {
+      "source": "WS/adder.v",
+      "destination": "WS/adder.v",
+      "source_sha256": "25885effc958ccd4d36fec284d881f8e0ea7352e65cd3f469c562f0508de4f9c",
+      "package_sha256": "07aa6d2a84754244bae1e32cc860cd2244c6fbede617061e0fc77dfae0fd78bc"
+    },
+    {
+      "source": "WS/Exact_8bit.v",
+      "destination": "WS/Exact_8bit.v",
+      "source_sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc",
+      "package_sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc"
+    },
+    {
+      "source": "WS/rfsp16x8.v",
+      "destination": "WS/rfsp16x8.v",
+      "source_sha256": "8dfb44b7c6259f0a63a0db8c75c32c2684a642b906200a25401b853e4e6635e3",
+      "package_sha256": "d7cd32c8031e55f863a9b3f7da98b9ba363b0970e37825b73389432febcfb10c"
+    },
+    {
+      "source": "WS/sram_banked.v",
+      "destination": "WS/sram_banked.v",
+      "source_sha256": "107324113942efedd2f75b0148faf3bfee43b813f84739e0313f43b108bd9cf2",
+      "package_sha256": "0ddcbba30f9a5fb9a48373233968d0da5ccd2427a061bfc5fe0f5c61206b543a"
+    },
+    {
+      "source": "WS/sram_timing_v014_sampling.v",
+      "destination": "WS/sram_timing_v014_sampling.v",
+      "source_sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed",
+      "package_sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed"
+    },
+    {
+      "source": "WS/pe_1sram_4mul.v",
+      "destination": "WS/pe_1sram_4mul.v",
+      "source_sha256": "cd65a46fc355d14c05805cebc97bd8ceadc809715cc73c8c700a83c7e4e6e23a",
+      "package_sha256": "77807e27508405525b2346340a7c3bf246a0148fd453ff8b4baeb4259d59f712"
+    },
+    {
+      "source": "WS/pe_array.v",
+      "destination": "WS/pe_array.v",
+      "source_sha256": "79106585680b4bb4e772549ab28d24ca7001dd8b011c98af35365e9b0e7cf9e0",
+      "package_sha256": "4ff50b3c628077bb5476b62017d5e34c5df74e384b586d7d75f370c978d3cc60"
+    },
+    {
+      "source": "WS/pe_axi_wrapper.v",
+      "destination": "WS/pe_axi_wrapper.v",
+      "source_sha256": "41a4c482a9f6c59ef57834b93ceb30fb84801485500a1d589d710dcc890b1929",
+      "package_sha256": "a45648ca7eb6f6d9be4faeb1724c72b1f2a5962140920ea13273aec62248cebd"
+    },
+    {
+      "source": "OS/adder.v",
+      "destination": "OS/adder.v",
+      "source_sha256": "4a98faafaa697477b462f52d5b122a610238d8a9d4b353cd6409e6beebde2957",
+      "package_sha256": "3f53d52af8ab661ef65071d861e930a875c716fc1529275891e1b36965e4a4f6"
+    },
+    {
+      "source": "OS/Exact_8bit.v",
+      "destination": "OS/Exact_8bit.v",
+      "source_sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc",
+      "package_sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc"
+    },
+    {
+      "source": "OS/rfsp16x8.v",
+      "destination": "OS/rfsp16x8.v",
+      "source_sha256": "8dfb44b7c6259f0a63a0db8c75c32c2684a642b906200a25401b853e4e6635e3",
+      "package_sha256": "d7cd32c8031e55f863a9b3f7da98b9ba363b0970e37825b73389432febcfb10c"
+    },
+    {
+      "source": "OS/sram_banked.v",
+      "destination": "OS/sram_banked.v",
+      "source_sha256": "107324113942efedd2f75b0148faf3bfee43b813f84739e0313f43b108bd9cf2",
+      "package_sha256": "0ddcbba30f9a5fb9a48373233968d0da5ccd2427a061bfc5fe0f5c61206b543a"
+    },
+    {
+      "source": "OS/sram_timing_v014_sampling.v",
+      "destination": "OS/sram_timing_v014_sampling.v",
+      "source_sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed",
+      "package_sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed"
+    },
+    {
+      "source": "OS/pe_1sram_4mul.v",
+      "destination": "OS/pe_1sram_4mul.v",
+      "source_sha256": "c01232ad1431f5335dfda2a42b6854dbf445ade6434563cc43b0ee62b44c5499",
+      "package_sha256": "c01232ad1431f5335dfda2a42b6854dbf445ade6434563cc43b0ee62b44c5499"
+    },
+    {
+      "source": "OS/pe_array.v",
+      "destination": "OS/pe_array.v",
+      "source_sha256": "892e4c4307d00a240d7d4cf8b38aef0af4526a58a5ca0b4fcd07445642fca9ae",
+      "package_sha256": "9a19fe275101a17faa9b4117b10d953e58121fb480d44bdf1a06af17afabecfc"
+    },
+    {
+      "source": "OS/pe_axi_wrapper.v",
+      "destination": "OS/pe_axi_wrapper.v",
+      "source_sha256": "a3773be853715e6168ec1c4f99c1efe1e7d7f666028b3cf6a3988d658ef51f73",
+      "package_sha256": "7e6f88069322872acd69251ae1fcf4bddec47404f1c5f019c907b3588675207f"
+    },
+    {
+      "source": "WS/tb_axi_ws.v",
+      "destination": "WS/tb_axi_ws.v",
+      "source_sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae",
+      "package_sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae"
+    },
+    {
+      "source": "OS/tb_axi_os.v",
+      "destination": "OS/tb_axi_os.v",
+      "source_sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644",
+      "package_sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644"
+    },
+    {
+      "source": "parameter/generate.py",
+      "destination": "parameter/generate.py",
+      "source_sha256": "72191af59cacfbc64d02e01d7921caecbc0f8d97eca64aff31789b8dfc25dff4",
+      "package_sha256": "6c002548eb681fff459f04285bf2025fc5dc336a0738dc1df791c25dde6c46fd"
+    },
+    {
+      "source": "parameter/verify_ws.py",
+      "destination": "parameter/verify_ws.py",
+      "source_sha256": "efcad25553d3a9b314a26221db2aa0eacfac9eacfefd238b108a4b86c95987c2",
+      "package_sha256": "a7c38ae2fd8e573f532d119b937f6f05898c0096cefecc8cac92a727e6959bf1"
+    },
+    {
+      "source": "parameter/verify_os.py",
+      "destination": "parameter/verify_os.py",
+      "source_sha256": "c5590fa47062232c8a2396acc84feed6b6e941e998a501997b7202f3c3be837f",
+      "package_sha256": "5b4b24d6c947e7d09cf7913417230c216ae4b81cb232bd97d88f114f2f0751e2"
+    },
+    {
+      "source": "parameter/tb_pe_array_WS.v",
+      "destination": "parameter/tb_pe_array_WS.v",
+      "source_sha256": "9614f830f368cab70fc44cfca7099f8e880722d5b445c4b3bf82d3f1c6f53171",
+      "package_sha256": "af9690b5dff484e65eb359ed5fc96724124e7efff6e40c92dbc22a4a531532cc"
+    },
+    {
+      "source": "parameter/tb_pe_array_OS.v",
+      "destination": "parameter/tb_pe_array_OS.v",
+      "source_sha256": "b5868584767e09cba78c8765943e60298ea3790dd2eb53d0ef27df3f22edefee",
+      "package_sha256": "8cc96e051f6cdb08da975837c9dda22c9a07d3654adc0d245001cc3df0c9ad52"
+    },
+    {
+      "source": "parameter/tb_sram_bank_edges.v",
+      "destination": "parameter/tb_sram_bank_edges.v",
+      "source_sha256": "70cf978f4a9f4e5ee7fe442125782bcff95469a1005b3752346b52638e775e07",
+      "package_sha256": "752a258a4d70a6932078e9993855f442e0003f5c3a48548d07c78e0931214299"
+    },
+    {
+      "source": "parameter/tb_pe_array_OS_bank_edges.v",
+      "destination": "parameter/tb_pe_array_OS_bank_edges.v",
+      "source_sha256": "e85e6fb0c1013896a0330d868dabde6ca73978ee0708e11ab087ec53b73b7954",
+      "package_sha256": "de4be45a567073187ea2d56d21726b83125362f6055cf2244b34b9f4235da0d4"
+    },
+    {
+      "source": "parameter/parameter.yaml",
+      "destination": "parameter/parameter.yaml",
+      "source_sha256": "fb0e6ae1c01faeecdcb2729f0d41b5001cd27ea670af352beffde62e799c6a8b",
+      "package_sha256": "15126774e97d76844c492ae6f4f11d38a71e0c0488770a3d4f202f731c6c5b8c"
+    },
+    {
+      "source": "synth.ys",
+      "destination": "synth/synth.ys",
+      "source_sha256": "a65f0d3443690159cbbe7d6fb43db98e64ae1c0abaa78ac483b791748192ab57",
+      "package_sha256": "a65f0d3443690159cbbe7d6fb43db98e64ae1c0abaa78ac483b791748192ab57"
+    },
+    {
+      "source": "sram_blackbox.v",
+      "destination": "synth/sram_blackbox.v",
+      "source_sha256": "11d3c42f6cf55284e6a5ac394046bd32675d0ff6570629cbff562dd7388a8aee",
+      "package_sha256": "11d3c42f6cf55284e6a5ac394046bd32675d0ff6570629cbff562dd7388a8aee"
+    }
+  ],
+  "excluded_categories": [
+    "Generated project snapshots",
+    "Simulation outputs and waveforms",
+    "Compiled VVP files",
+    "Historical and handwritten testbenches superseded by retained suites",
+    "Backups and duplicate module drafts",
+    "Old edge scripts and obsolete tutorial reference scripts",
+    "Stale documentation replaced by current English documentation"
+  ],
+  "checks": {
+    "python_structure_preserved": [
+      "parameter/generate.py",
+      "parameter/verify_ws.py",
+      "parameter/verify_os.py"
+    ],
+    "verilog_logic_preserved": [
+      "WS/adder.v",
+      "WS/Exact_8bit.v",
+      "WS/rfsp16x8.v",
+      "WS/sram_banked.v",
+      "WS/sram_timing_v014_sampling.v",
+      "WS/pe_1sram_4mul.v",
+      "WS/pe_array.v",
+      "WS/pe_axi_wrapper.v",
+      "OS/adder.v",
+      "OS/Exact_8bit.v",
+      "OS/rfsp16x8.v",
+      "OS/sram_banked.v",
+      "OS/sram_timing_v014_sampling.v",
+      "OS/pe_1sram_4mul.v",
+      "OS/pe_array.v",
+      "OS/pe_axi_wrapper.v",
+      "WS/tb_axi_ws.v",
+      "OS/tb_axi_os.v",
+      "parameter/tb_pe_array_WS.v",
+      "parameter/tb_pe_array_OS.v",
+      "parameter/tb_sram_bank_edges.v",
+      "parameter/tb_pe_array_OS_bank_edges.v",
+      "sram_blackbox.v"
+    ],
+    "rtl_simulation_rerun": false,
+    "software_generation_and_vector_comparison": [
+      {
+        "flow": "WS",
+        "config": {
+          "DATAFLOW": "WS",
+          "SRAM_ROW": 16,
+          "SRAM_COL": 8,
+          "SRAM_BANK": 3,
+          "MUL_NUM": 8,
+          "MUL_A_WIDTH": 8,
+          "MUL_W_WIDTH": 8,
+          "MUL_TYPE": 1,
+          "MUL_SIGNED": 1,
+          "ACC_WIDTH": 24,
+          "ADD_TYPE": 1,
+          "PE_ROW": 2,
+          "PE_COL": 3
+        },
+        "vector_counts": {
+          "activations.hex": 6144,
+          "expected.hex": 9216,
+          "psum_in.hex": 9216,
+          "weights.hex": 288
+        },
+        "original_and_english_vectors_equal": true
+      },
+      {
+        "flow": "OS",
+        "config": {
+          "DATAFLOW": "OS",
+          "SRAM_ROW": 16,
+          "SRAM_COL": 8,
+          "SRAM_BANK": 3,
+          "MUL_NUM": 8,
+          "MUL_A_WIDTH": 8,
+          "MUL_W_WIDTH": 8,
+          "MUL_TYPE": 1,
+          "MUL_SIGNED": 1,
+          "ACC_WIDTH": 24,
+          "ADD_TYPE": 1,
+          "PE_ROW": 2,
+          "PE_COL": 3
+        },
+        "vector_counts": {
+          "activations.hex": 1536,
+          "expected.hex": 48,
+          "weights.hex": 288
+        },
+        "original_and_english_vectors_equal": true
+      }
+    ],
+    "validation_method": "Bundled Python with a temporary flat-YAML test stub; no compiler or simulator call was executed.",
+    "no_chinese_in_package_files_or_names": true,
+    "invalid_integer_cases_rejected": 54
+  },
+  "package_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "397cd63f368f96b8ecde3f8ae6b57293d47541de5f66cb732fe841d2bbe396ad",
+      "bytes": 176
+    },
+    {
+      "path": "docs/INTERFACES.md",
+      "sha256": "6a24a427f1bb18a5aa670bbff59e92824ff14fb732a10c4649281042ad935433",
+      "bytes": 7007
+    },
+    {
+      "path": "docs/SUPPORT_AND_VALIDATION.md",
+      "sha256": "2598137080bd097b02d312e73dc95928e2e1e9fc53511e04518c00113f4186f9",
+      "bytes": 6298
+    },
+    {
+      "path": "OS/adder.v",
+      "sha256": "3f53d52af8ab661ef65071d861e930a875c716fc1529275891e1b36965e4a4f6",
+      "bytes": 10316
+    },
+    {
+      "path": "OS/Exact_8bit.v",
+      "sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc",
+      "bytes": 10991
+    },
+    {
+      "path": "OS/pe_1sram_4mul.v",
+      "sha256": "c01232ad1431f5335dfda2a42b6854dbf445ade6434563cc43b0ee62b44c5499",
+      "bytes": 4790
+    },
+    {
+      "path": "OS/pe_array.v",
+      "sha256": "9a19fe275101a17faa9b4117b10d953e58121fb480d44bdf1a06af17afabecfc",
+      "bytes": 5186
+    },
+    {
+      "path": "OS/pe_axi_wrapper.v",
+      "sha256": "7e6f88069322872acd69251ae1fcf4bddec47404f1c5f019c907b3588675207f",
+      "bytes": 27033
+    },
+    {
+      "path": "OS/rfsp16x8.v",
+      "sha256": "d7cd32c8031e55f863a9b3f7da98b9ba363b0970e37825b73389432febcfb10c",
+      "bytes": 811
+    },
+    {
+      "path": "OS/sources.f",
+      "sha256": "2ce8477834524d83ae0af275782de22913a6305417552b23b81bf09acc8b258f",
+      "bytes": 126
+    },
+    {
+      "path": "OS/sram_banked.v",
+      "sha256": "0ddcbba30f9a5fb9a48373233968d0da5ccd2427a061bfc5fe0f5c61206b543a",
+      "bytes": 1613
+    },
+    {
+      "path": "OS/sram_timing_v014_sampling.v",
+      "sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed",
+      "bytes": 6569
+    },
+    {
+      "path": "OS/tb_axi_os.v",
+      "sha256": "584b34b517e359391dfdf4de73d4d1d5361907fd7da55108cbf721b0c20e8644",
+      "bytes": 19330
+    },
+    {
+      "path": "parameter/generate.py",
+      "sha256": "6c002548eb681fff459f04285bf2025fc5dc336a0738dc1df791c25dde6c46fd",
+      "bytes": 10287
+    },
+    {
+      "path": "parameter/parameter.yaml",
+      "sha256": "15126774e97d76844c492ae6f4f11d38a71e0c0488770a3d4f202f731c6c5b8c",
+      "bytes": 358
+    },
+    {
+      "path": "parameter/tb_pe_array_OS.v",
+      "sha256": "8cc96e051f6cdb08da975837c9dda22c9a07d3654adc0d245001cc3df0c9ad52",
+      "bytes": 12670
+    },
+    {
+      "path": "parameter/tb_pe_array_OS_bank_edges.v",
+      "sha256": "de4be45a567073187ea2d56d21726b83125362f6055cf2244b34b9f4235da0d4",
+      "bytes": 9289
+    },
+    {
+      "path": "parameter/tb_pe_array_WS.v",
+      "sha256": "af9690b5dff484e65eb359ed5fc96724124e7efff6e40c92dbc22a4a531532cc",
+      "bytes": 9321
+    },
+    {
+      "path": "parameter/tb_sram_bank_edges.v",
+      "sha256": "752a258a4d70a6932078e9993855f442e0003f5c3a48548d07c78e0931214299",
+      "bytes": 4854
+    },
+    {
+      "path": "parameter/verify_os.py",
+      "sha256": "5b4b24d6c947e7d09cf7913417230c216ae4b81cb232bd97d88f114f2f0751e2",
+      "bytes": 11913
+    },
+    {
+      "path": "parameter/verify_ws.py",
+      "sha256": "a7c38ae2fd8e573f532d119b937f6f05898c0096cefecc8cac92a727e6959bf1",
+      "bytes": 14349
+    },
+    {
+      "path": "README.md",
+      "sha256": "05d9af667862ab99bb734f874727b63c8f3c737df5904aceac23e85fc0f04877",
+      "bytes": 6586
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "dfcbd1adfe01c18d3fa674fb124b1e5f4faed8c645c85d34f70edbff8d6a2b90",
+      "bytes": 8
+    },
+    {
+      "path": "synth/sram_blackbox.v",
+      "sha256": "11d3c42f6cf55284e6a5ac394046bd32675d0ff6570629cbff562dd7388a8aee",
+      "bytes": 205
+    },
+    {
+      "path": "synth/synth.ys",
+      "sha256": "a65f0d3443690159cbbe7d6fb43db98e64ae1c0abaa78ac483b791748192ab57",
+      "bytes": 387
+    },
+    {
+      "path": "WS/adder.v",
+      "sha256": "07aa6d2a84754244bae1e32cc860cd2244c6fbede617061e0fc77dfae0fd78bc",
+      "bytes": 10335
+    },
+    {
+      "path": "WS/Exact_8bit.v",
+      "sha256": "69d155e71f2a28a8174c07184b24ec6aa321fd6b86d2aadb69afe42740012cbc",
+      "bytes": 10991
+    },
+    {
+      "path": "WS/pe_1sram_4mul.v",
+      "sha256": "77807e27508405525b2346340a7c3bf246a0148fd453ff8b4baeb4259d59f712",
+      "bytes": 3907
+    },
+    {
+      "path": "WS/pe_array.v",
+      "sha256": "4ff50b3c628077bb5476b62017d5e34c5df74e384b586d7d75f370c978d3cc60",
+      "bytes": 3584
+    },
+    {
+      "path": "WS/pe_axi_wrapper.v",
+      "sha256": "a45648ca7eb6f6d9be4faeb1724c72b1f2a5962140920ea13273aec62248cebd",
+      "bytes": 29485
+    },
+    {
+      "path": "WS/rfsp16x8.v",
+      "sha256": "d7cd32c8031e55f863a9b3f7da98b9ba363b0970e37825b73389432febcfb10c",
+      "bytes": 811
+    },
+    {
+      "path": "WS/sources.f",
+      "sha256": "2ce8477834524d83ae0af275782de22913a6305417552b23b81bf09acc8b258f",
+      "bytes": 126
+    },
+    {
+      "path": "WS/sram_banked.v",
+      "sha256": "0ddcbba30f9a5fb9a48373233968d0da5ccd2427a061bfc5fe0f5c61206b543a",
+      "bytes": 1613
+    },
+    {
+      "path": "WS/sram_timing_v014_sampling.v",
+      "sha256": "24583f34396de3321ac2d4b47745173e8864782c6ed13f8ab14913081b1714ed",
+      "bytes": 6569
+    },
+    {
+      "path": "WS/tb_axi_ws.v",
+      "sha256": "09e92258a5aed90aaa894c918c17a5c73ae9aada807dc39930ae8fb6ad1bfaae",
+      "bytes": 18172
+    }
+  ]
+}
