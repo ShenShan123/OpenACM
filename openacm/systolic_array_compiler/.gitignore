@@ -1,0 +1,13 @@
+# Generated projects and verification outputs
+parameterization/generated/
+**/verification/
+**/__pycache__/
+*.pyc
+*.vvp
+*.vcd
+*.fst
+*.log
+*.exit
+*.pid
+WS/synth/
+OS/synth/
